@@ -1,0 +1,29 @@
+# Software installations and containers
+/conda_envs/
+/conda_pkgs/
+/containers/
+/software_packages/
+
+# Data and outputs - exclude pending review
+/data/
+/data_and_config/
+/results/
+/logs/
+
+# Third-party source code - exclude pending review
+/viral-ngs-v1.25.0/
+/viral-ngs-v1.25.0-adapted/
+
+# Large bioinformatics file types
+*.sif
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.cram
+*.sra
+
+# Python cache files
+__pycache__/
+*.pyc
