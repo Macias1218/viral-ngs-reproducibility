@@ -12,6 +12,20 @@ The purpose of this project was to reproduce the viral-ngs analysis described in
 - Original study- https://www.mdpi.com/1999-4915/16/12/1824?utm_source=chatgpt.com
 - Zenodo data repository- https://zenodo.org/records/19188632?utm_source=chatgpt.com
 
+## Original Study Scripts
+
+The original study's scripts and associated materials are
+available through the Zenodo repository:
+https://zenodo.org/records/19188632
+
+These materials are distributed under the Creative Commons
+Attribution 4.0 International license:
+https://creativecommons.org/licenses/by/4.0/
+
+Some original scripts contain environment-specific paths and
+require configuration before they can be executed on another
+computing system.
+
 ## Computational Environment
 The analysis was conducted using Northeastern University's high-performance computing (HPC) environment.
 Compuational tolls included Linux, Slurm, Conda, and Apptainer.
