@@ -1,0 +1,28 @@
+# Viral-ngs Reproducibility Project
+
+## Project Overview
+The purpose of this project was to reproduce the viral-ngs analysis described in the original study. The pipeline was tested using HIV-1 subtype B sequencing data to assess its ability to reconstruct viral consensus seqeunces. This project highlighted the importance of evaluating software compatibility and analytical performance when applying publicly available bioinformatics tools to specific datasets.
+
+## Research Objectives
+- Reproduce the viral-ngs workflow described in the original study.
+- Identify and address software compatibility and dependency challenges encountered during pipeline implementation.
+- Evaluate reproducibility by examining generated consensus sequences and potential discrepancies.
+
+## Original Study and Data Availability
+- Original study- https://www.mdpi.com/1999-4915/16/12/1824?utm_source=chatgpt.com
+- Zenodo data repository- https://zenodo.org/records/19188632?utm_source=chatgpt.com
+
+## Computational Environment
+The analysis was conducted using Northeastern University's high-performance computing (HPC) environment.
+Compuational tolls included Linux, Slurm, Conda, and Apptainer.
+
+## Challenges and Adaptations
+Challenges encountered during implementation included software dependency management, compatibility with legacy software, adapter trimming, and assembly refinement.
+Changes to the original workflow and troubleshooting procedures were documented throughout the project.
+
+## Reproducibility
+Large sequencing datasets, installed software environments, and container binaries are excluded from this repository.
+Researchers should obtain these resources from their original sources.
+
+## Acknowledgements
+This project was conducted as part of the Master of Science in Bioinformatics program at Northeastern University. Credit is given to the authors of the original study and developers of viral-ngs.
