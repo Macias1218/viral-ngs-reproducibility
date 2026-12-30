@@ -31,6 +31,11 @@ The analysis was conducted using Northeastern University's high-performance comp
 Compuational tolls included Linux, Slurm, Conda, and Apptainer.
 The post-MUSCLE Conda environment specification contains a local package reference for MUSCLE version 3.8.1551 (build h7d875b9_6). To recreate this environment, obtain the corresponding package and update the local file URI in a copy of the environment specification.
 
+## Results
+The viral-ngs workflow generated a refined consensus sequence of 8,811 bp from the SIM_B_lowcov_nocont dataset. Following cropping and nucleotide standardization, the final consensus was 8,605 bp long and contained 99.9884% unambiguous bases, with a GC content of 40.56%.
+
+Definitive reconstruction accuracy could not be established because the golden consensus was not identified. Position-by-position validation and downstream variant calling remain outstanding, and environment restoration has not yet been independently tested.
+
 ## Challenges and Adaptations
 Challenges encountered during implementation included software dependency management, compatibility with legacy software, adapter trimming, and assembly refinement.
 Changes to the original workflow and troubleshooting procedures were documented throughout the project.
