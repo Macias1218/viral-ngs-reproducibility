@@ -1,0 +1,49 @@
+# Adapter Parameter Comparison
+
+Date: 2026-12-01
+
+## Rationale
+The historical viral-ngs v1.25.0 Trimmomatic wrapper automatically appends adapter clipping parameters 2:30:12. The authors' vngs.sh script instead specifies 2:10:7:1:true.
+
+## Modification
+A separate copy of viral-ngs v1.25.0 was created. One line in tools/trimmomatic.py was modified to accept explicitly supplied adapter parameters while preserving the historical default behavior.
+
+The original source code remains unchanged. The modification is recorded in: docs/trimmomatic_adapter_compatibility.patch
+
+## Experimental Design
+Dataset: SIM_B_lowcov_nocont
+Input: 8800 read pairs
+
+Run A: Original viral-ngs, historical defaults
+ILLUMINACLIP parameters: 2:30:12
+
+Run B: Adapted viral-ngs, authors' parameters
+ILLUMINACLIP parameters: 2:10:7:1:true
+
+All other settings will be held constant where possible.
+
+## Software Versions
+viral-ngs: 1.25.0
+SPAdes: 3.12.0
+Trimmomatic: 0.38
+PRINSEQ: 0.20.
+
+## Validation Completed 
+-Original and adapted source directories compared.
+-Exactly one source code line changed.
+- Both adapter argument expressions tested.
+- Adapted wrapper imported inside Apptainer.
+- Both wrapper commands verified using mocking.
+
+## Planned Comparison
+- Read retention
+- Duplicate removal
+- Contig count
+- Total assembly length
+- Longest contig
+- N50
+- Final consensus accuracy
+- Computational performance
+
+## Limitations
+Acutal trimming and assembly remain untested. The authors' other internal software defaults have not been independently confirmed. A single dataset provides a case-specific parameter sensitivity analysis.

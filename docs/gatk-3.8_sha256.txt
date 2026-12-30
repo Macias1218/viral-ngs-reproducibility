@@ -1,0 +1,2 @@
+a0829534d2d0ca3ebfbd3b524a9b50427ff238e0db400d6e9e479242d98cbe5c  /package-archive-gatk-GenomeAnalysisTK-3.8-1-0-gf15c1c3ef.tar.bz2
+4c7c52b0344acbe87ee05d0ae2639d2d905e2f5b5414dc8ad2b97891b79d0bb1  /GenomeAnalysisTK.jar

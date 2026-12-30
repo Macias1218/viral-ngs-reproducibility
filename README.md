@@ -15,6 +15,7 @@ The purpose of this project was to reproduce the viral-ngs analysis described in
 ## Computational Environment
 The analysis was conducted using Northeastern University's high-performance computing (HPC) environment.
 Compuational tolls included Linux, Slurm, Conda, and Apptainer.
+The post-MUSCLE Conda environment specification contains a local package reference for MUSCLE version 3.8.1551 (build h7d875b9_6). To recreate this environment, obtain the corresponding package and update the local file URI in a copy of the environment specification.
 
 ## Challenges and Adaptations
 Challenges encountered during implementation included software dependency management, compatibility with legacy software, adapter trimming, and assembly refinement.
@@ -26,3 +27,4 @@ Researchers should obtain these resources from their original sources.
 
 ## Acknowledgements
 This project was conducted as part of the Master of Science in Bioinformatics program at Northeastern University. Credit is given to the authors of the original study and developers of viral-ngs.
+The viral-ngs software was developed by the Broad Institute and is distributed under a BSD-style license. This repository includes a compatibility patch for viral-ngs v1.25.0. The original software license is provided in docs/viral-ngs-LICENSE.txt. This project is independent of and is not endorsed by the Broad Institute.

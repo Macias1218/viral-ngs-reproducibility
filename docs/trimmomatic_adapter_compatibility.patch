@@ -1,0 +1,11 @@
+--- a/tools/trimmomatic.py	2026-11-16 15:43:47.684188456 -0500
++++ b/tools/trimmomatic.py	2026-12-01 16:09:58.600988785 -0500
+@@ -70,7 +70,7 @@
+                     maxinfo_strictness=maxinfo_strictness,
+                 ), 
+                 'MINLEN:{minlength_to_keep}'.format(minlength_to_keep=minlength_to_keep),
+-                'ILLUMINACLIP:{clipFasta}:2:30:12'.format(clipFasta=clipFasta)
++                'ILLUMINACLIP:{}'.format(clipFasta if ':' in clipFasta else clipFasta + ':2:30:12')
+             ]
+         )
+ 
